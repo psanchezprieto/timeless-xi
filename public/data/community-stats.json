@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-11-28T15:03:57.367Z",
+  "updatedAt": "2026-11-29T15:05:09.782Z",
   "periodDays": 90,
-  "sinceDate": "2026-08-30T15:03:55.953Z",
-  "totalStarts": 305,
-  "totalWins": 88,
-  "winRate": 28.9,
+  "sinceDate": "2026-08-31T15:05:08.692Z",
+  "totalStarts": 297,
+  "totalWins": 83,
+  "winRate": 27.9,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 35
+      "count": 30
     },
     {
       "rank": 2,
       "country": "France",
-      "count": 23
+      "count": 22
     },
     {
       "rank": 3,
       "country": "Spain",
-      "count": 22
+      "count": 21
     },
     {
       "rank": 4,
       "country": "Portugal",
-      "count": 16
+      "count": 15
     },
     {
       "rank": 5,
@@ -41,22 +41,22 @@
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 35
+      "count": 30
     },
     {
       "rank": 2,
       "country": "France",
-      "count": 23
+      "count": 22
     },
     {
       "rank": 3,
       "country": "Spain",
-      "count": 22
+      "count": 21
     },
     {
       "rank": 4,
       "country": "Portugal",
-      "count": 16
+      "count": 15
     },
     {
       "rank": 5,
@@ -72,7 +72,7 @@
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 116,
+      "totalVotes": 109,
       "team": [
         {
           "position": "GK",
@@ -94,8 +94,8 @@
         },
         {
           "position": "CB",
-          "name": "Hilderaldo Bellini",
-          "count": 9,
+          "name": "Djalma Santos",
+          "count": 7,
           "country": "Brazil",
           "positions": [
             "CB"
@@ -103,8 +103,8 @@
         },
         {
           "position": "CB",
-          "name": "Djalma Santos",
-          "count": 8,
+          "name": "Hilderaldo Bellini",
+          "count": 7,
           "country": "Brazil",
           "positions": [
             "CB"
@@ -113,7 +113,7 @@
         {
           "position": "LB",
           "name": "Roberto Carlos",
-          "count": 14,
+          "count": 12,
           "country": "Brazil",
           "positions": [
             "LB"
@@ -158,7 +158,7 @@
         {
           "name": "Ousmane Dembélé",
           "position": "MID",
-          "count": 18,
+          "count": 17,
           "country": "France",
           "positions": [
             "MID"
@@ -167,7 +167,7 @@
         {
           "name": "Gaizka Mendieta",
           "position": "MID",
-          "count": 16,
+          "count": 15,
           "country": "Spain",
           "positions": [
             "MID"
@@ -177,7 +177,7 @@
       "topPlayers": [
         {
           "name": "Ousmane Dembélé",
-          "count": 18,
+          "count": 17,
           "country": "France",
           "positions": [
             "MID"
@@ -185,18 +185,10 @@
         },
         {
           "name": "Gaizka Mendieta",
-          "count": 16,
+          "count": 15,
           "country": "Spain",
           "positions": [
             "MID"
-          ]
-        },
-        {
-          "name": "Roberto Carlos",
-          "count": 14,
-          "country": "Brazil",
-          "positions": [
-            "LB"
           ]
         },
         {
@@ -205,6 +197,14 @@
           "country": "Argentina",
           "positions": [
             "RB"
+          ]
+        },
+        {
+          "name": "Roberto Carlos",
+          "count": 12,
+          "country": "Brazil",
+          "positions": [
+            "LB"
           ]
         },
         {
@@ -219,12 +219,12 @@
     },
     {
       "formation": "4-3-3",
-      "totalVotes": 33,
+      "totalVotes": 29,
       "team": [
         {
           "position": "GK",
           "name": "Gilmar",
-          "count": 4,
+          "count": 3,
           "country": "Brazil",
           "positions": [
             "GK"
@@ -241,8 +241,8 @@
         },
         {
           "position": "CB",
-          "name": "Marquinhos",
-          "count": 3,
+          "name": "David Luiz",
+          "count": 2,
           "country": "Brazil",
           "positions": [
             "CB"
@@ -250,8 +250,8 @@
         },
         {
           "position": "CB",
-          "name": "Thiago Silva",
-          "count": 3,
+          "name": "Hilderaldo Bellini",
+          "count": 2,
           "country": "Brazil",
           "positions": [
             "CB"
@@ -259,18 +259,18 @@
         },
         {
           "position": "LB",
-          "name": "Nílton Santos",
-          "count": 3,
-          "country": "Brazil",
+          "name": "Bixente Lizarazu",
+          "count": 2,
+          "country": "France",
           "positions": [
             "LB"
           ]
         },
         {
           "position": "CM",
-          "name": "Dunga",
-          "count": 4,
-          "country": "Brazil",
+          "name": "Corentin Tolisso",
+          "count": 2,
+          "country": "France",
           "positions": [
             "CM"
           ]
@@ -278,7 +278,7 @@
         {
           "position": "CM",
           "name": "Didi",
-          "count": 3,
+          "count": 2,
           "country": "Brazil",
           "positions": [
             "CM"
@@ -310,6 +310,15 @@
           "positions": [
             "LW"
           ]
+        },
+        {
+          "name": "Hugo Lloris",
+          "position": "GK",
+          "count": 3,
+          "country": "France",
+          "positions": [
+            "GK"
+          ]
         }
       ],
       "topPlayers": [
@@ -322,22 +331,6 @@
           ]
         },
         {
-          "name": "Dunga",
-          "count": 4,
-          "country": "Brazil",
-          "positions": [
-            "CM"
-          ]
-        },
-        {
-          "name": "Gilmar",
-          "count": 4,
-          "country": "Brazil",
-          "positions": [
-            "GK"
-          ]
-        },
-        {
           "name": "Benjamin Pavard",
           "count": 3,
           "country": "France",
@@ -346,11 +339,27 @@
           ]
         },
         {
-          "name": "Didi",
+          "name": "Gilmar",
           "count": 3,
           "country": "Brazil",
           "positions": [
-            "CM"
+            "GK"
+          ]
+        },
+        {
+          "name": "Hugo Lloris",
+          "count": 3,
+          "country": "France",
+          "positions": [
+            "GK"
+          ]
+        },
+        {
+          "name": "Kylian Mbappé",
+          "count": 3,
+          "country": "France",
+          "positions": [
+            "ST"
           ]
         }
       ]
@@ -507,12 +516,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 258
+      "count": 252
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 30
+      "count": 28
     },
     {
       "rank": 3,
@@ -533,7 +542,7 @@
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 23,
+      "count": 22,
       "country": "France",
       "positions": [
         "MID",
@@ -541,28 +550,19 @@
       ]
     },
     {
-      "name": "Roberto Carlos",
-      "count": 18,
-      "country": "Brazil",
-      "positions": [
-        "LB"
-      ]
-    },
-    {
       "name": "Gaizka Mendieta",
-      "count": 17,
+      "count": 16,
       "country": "Spain",
       "positions": [
         "MID"
       ]
     },
     {
-      "name": "Jairzinho",
-      "count": 13,
+      "name": "Roberto Carlos",
+      "count": 15,
       "country": "Brazil",
       "positions": [
-        "MID",
-        "RW"
+        "LB"
       ]
     },
     {
@@ -574,17 +574,8 @@
       ]
     },
     {
-      "name": "Nílton Santos",
-      "count": 13,
-      "country": "Brazil",
-      "positions": [
-        "CB",
-        "LB"
-      ]
-    },
-    {
       "name": "Djalma Santos",
-      "count": 12,
+      "count": 11,
       "country": "Brazil",
       "positions": [
         "CB",
@@ -593,24 +584,41 @@
     },
     {
       "name": "Gilmar",
-      "count": 12,
+      "count": 11,
       "country": "Brazil",
       "positions": [
         "GK"
       ]
     },
     {
-      "name": "Rivellino",
-      "count": 12,
+      "name": "Nílton Santos",
+      "count": 11,
       "country": "Brazil",
       "positions": [
-        "CM",
-        "MID"
+        "CB",
+        "LB"
+      ]
+    },
+    {
+      "name": "Pelé",
+      "count": 11,
+      "country": "Brazil",
+      "positions": [
+        "ST"
+      ]
+    },
+    {
+      "name": "Benjamin Pavard",
+      "count": 10,
+      "country": "France",
+      "positions": [
+        "CB",
+        "RB"
       ]
     },
     {
       "name": "Carlos Alberto",
-      "count": 11,
+      "count": 10,
       "country": "Brazil",
       "positions": [
         "RB"
@@ -618,7 +626,7 @@
     },
     {
       "name": "Cristiano Ronaldo",
-      "count": 11,
+      "count": 10,
       "country": "Portugal",
       "positions": [
         "LW",
@@ -629,31 +637,31 @@
   ],
   "topWinningTeam": {
     "country": "Brazil",
-    "count": 20
+    "count": 17
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 76
+    "count": 72
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 56,
-      "country": "Portugal"
-    },
-    {
-      "coach": "Vicente Feola",
       "count": 52,
       "country": "Brazil"
     },
     {
       "coach": "Michel Hidalgo",
-      "count": 44,
+      "count": 42,
       "country": "France"
     },
     {
+      "coach": "Vicente Feola",
+      "count": 40,
+      "country": "Brazil"
+    },
+    {
       "coach": "Luis Aragonés",
-      "count": 41,
+      "count": 39,
       "country": "Spain"
     },
     {
