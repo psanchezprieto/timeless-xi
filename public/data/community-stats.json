@@ -1,78 +1,78 @@
 {
-  "updatedAt": "2026-11-30T18:24:41.652Z",
+  "updatedAt": "2026-12-02T01:15:50.218Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-01T18:24:40.599Z",
-  "totalStarts": 270,
-  "totalWins": 75,
-  "winRate": 27.8,
+  "sinceDate": "2026-09-03T01:15:49.203Z",
+  "totalStarts": 262,
+  "totalWins": 78,
+  "winRate": 29.8,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 26
+      "count": 27
     },
     {
       "rank": 2,
       "country": "Spain",
-      "count": 20
+      "count": 21
     },
     {
       "rank": 3,
       "country": "France",
-      "count": 19
+      "count": 20
     },
     {
       "rank": 4,
-      "country": "Portugal",
-      "count": 14
+      "country": "Argentina",
+      "count": 15
     },
     {
       "rank": 5,
-      "country": "Argentina",
+      "country": "Portugal",
       "count": 14
     },
     {
       "rank": 6,
       "country": "Jordan",
-      "count": 11
+      "count": 12
     }
   ],
   "topNations": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 26
+      "count": 27
     },
     {
       "rank": 2,
       "country": "Spain",
-      "count": 20
+      "count": 21
     },
     {
       "rank": 3,
       "country": "France",
-      "count": 19
+      "count": 20
     },
     {
       "rank": 4,
-      "country": "Portugal",
-      "count": 14
+      "country": "Argentina",
+      "count": 15
     },
     {
       "rank": 5,
-      "country": "Argentina",
+      "country": "Portugal",
       "count": 14
     },
     {
       "rank": 6,
       "country": "Jordan",
-      "count": 11
+      "count": 12
     }
   ],
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 100,
+      "totalVotes": 103,
       "team": [
         {
           "position": "GK",
@@ -94,7 +94,7 @@
         },
         {
           "position": "CB",
-          "name": "Hilderaldo Bellini",
+          "name": "Djalma Santos",
           "count": 7,
           "country": "Brazil",
           "positions": [
@@ -103,9 +103,9 @@
         },
         {
           "position": "CB",
-          "name": "Ricardo Carvalho",
+          "name": "Hilderaldo Bellini",
           "count": 7,
-          "country": "Portugal",
+          "country": "Brazil",
           "positions": [
             "CB"
           ]
@@ -130,11 +130,20 @@
         },
         {
           "position": "CM",
-          "name": "Gérson",
+          "name": "Andrés Iniesta",
           "count": 5,
-          "country": "Brazil",
+          "country": "Spain",
           "positions": [
             "CM"
+          ]
+        },
+        {
+          "position": "ST",
+          "name": "Pelé",
+          "count": 7,
+          "country": "Brazil",
+          "positions": [
+            "ST"
           ]
         },
         {
@@ -147,18 +156,9 @@
           ]
         },
         {
-          "position": "ST",
-          "name": "Eldor Shomurodov",
-          "count": 6,
-          "country": "Uzbekistan",
-          "positions": [
-            "ST"
-          ]
-        },
-        {
           "name": "Ousmane Dembélé",
           "position": "MID",
-          "count": 15,
+          "count": 16,
           "country": "France",
           "positions": [
             "MID"
@@ -167,7 +167,7 @@
         {
           "name": "Gaizka Mendieta",
           "position": "MID",
-          "count": 14,
+          "count": 15,
           "country": "Spain",
           "positions": [
             "MID"
@@ -177,7 +177,7 @@
       "topPlayers": [
         {
           "name": "Ousmane Dembélé",
-          "count": 15,
+          "count": 16,
           "country": "France",
           "positions": [
             "MID"
@@ -185,7 +185,7 @@
         },
         {
           "name": "Gaizka Mendieta",
-          "count": 14,
+          "count": 15,
           "country": "Spain",
           "positions": [
             "MID"
@@ -200,19 +200,19 @@
           ]
         },
         {
+          "name": "Florent Malouda",
+          "count": 10,
+          "country": "France",
+          "positions": [
+            "MID"
+          ]
+        },
+        {
           "name": "Nour Bani Attiah",
           "count": 10,
           "country": "Jordan",
           "positions": [
             "GK"
-          ]
-        },
-        {
-          "name": "Roberto Carlos",
-          "count": 10,
-          "country": "Brazil",
-          "positions": [
-            "LB"
           ]
         }
       ]
@@ -516,12 +516,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 226
+      "count": 219
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 27
+      "count": 26
     },
     {
       "rank": 3,
@@ -542,7 +542,7 @@
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 19,
+      "count": 20,
       "country": "France",
       "positions": [
         "MID",
@@ -551,7 +551,7 @@
     },
     {
       "name": "Gaizka Mendieta",
-      "count": 15,
+      "count": 16,
       "country": "Spain",
       "positions": [
         "MID"
@@ -575,11 +575,28 @@
     },
     {
       "name": "Djalma Santos",
-      "count": 10,
+      "count": 11,
       "country": "Brazil",
       "positions": [
         "CB",
         "RB"
+      ]
+    },
+    {
+      "name": "Benjamin Pavard",
+      "count": 10,
+      "country": "France",
+      "positions": [
+        "CB",
+        "RB"
+      ]
+    },
+    {
+      "name": "Florent Malouda",
+      "count": 10,
+      "country": "France",
+      "positions": [
+        "MID"
       ]
     },
     {
@@ -588,6 +605,14 @@
       "country": "Jordan",
       "positions": [
         "GK"
+      ]
+    },
+    {
+      "name": "Pelé",
+      "count": 10,
+      "country": "Brazil",
+      "positions": [
+        "ST"
       ]
     },
     {
@@ -600,73 +625,47 @@
       ]
     },
     {
-      "name": "Benjamin Pavard",
-      "count": 9,
-      "country": "France",
+      "name": "Silvio Marzolini",
+      "count": 10,
+      "country": "Argentina",
       "positions": [
         "CB",
-        "RB"
-      ]
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "count": 9,
-      "country": "Portugal",
-      "positions": [
-        "LW",
-        "MID",
-        "ST"
-      ]
-    },
-    {
-      "name": "Florent Malouda",
-      "count": 9,
-      "country": "France",
-      "positions": [
-        "MID"
-      ]
-    },
-    {
-      "name": "Gilmar",
-      "count": 9,
-      "country": "Brazil",
-      "positions": [
-        "GK"
+        "LB"
       ]
     }
   ],
   "topWinningTeam": {
     "country": "Brazil",
-    "count": 14
+    "count": 17
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 65
+    "count": 68
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 50,
-      "country": "Brazil"
+      "count": 52,
+      "country": "Portugal"
     },
     {
       "coach": "Luis Aragonés",
-      "count": 37,
+      "count": 39,
       "country": "Spain"
     },
     {
-      "coach": "Michel Hidalgo",
-      "count": 36,
-      "country": "France"
-    },
-    {
       "coach": "Mário Zagallo",
-      "count": 32,
+      "count": 38,
       "country": "Brazil"
     },
     {
+      "coach": "Michel Hidalgo",
+      "count": 38,
+      "country": "France"
+    },
+    {
       "coach": "Vicente Feola",
-      "count": 32,
+      "count": 36,
       "country": "Brazil"
     }
   ]
