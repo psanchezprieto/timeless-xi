@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-02T01:15:50.218Z",
+  "updatedAt": "2026-12-03T06:16:56.152Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-03T01:15:49.203Z",
-  "totalStarts": 262,
-  "totalWins": 78,
-  "winRate": 29.8,
+  "sinceDate": "2026-09-04T06:16:55.082Z",
+  "totalStarts": 258,
+  "totalWins": 75,
+  "winRate": 29.1,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 27
+      "count": 25
     },
     {
       "rank": 2,
@@ -41,7 +41,7 @@
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 27
+      "count": 25
     },
     {
       "rank": 2,
@@ -72,7 +72,7 @@
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 103,
+      "totalVotes": 101,
       "team": [
         {
           "position": "GK",
@@ -94,15 +94,6 @@
         },
         {
           "position": "CB",
-          "name": "Djalma Santos",
-          "count": 7,
-          "country": "Brazil",
-          "positions": [
-            "CB"
-          ]
-        },
-        {
-          "position": "CB",
           "name": "Hilderaldo Bellini",
           "count": 7,
           "country": "Brazil",
@@ -111,10 +102,19 @@
           ]
         },
         {
+          "position": "CB",
+          "name": "Ricardo Carvalho",
+          "count": 7,
+          "country": "Portugal",
+          "positions": [
+            "CB"
+          ]
+        },
+        {
           "position": "LB",
-          "name": "Roberto Carlos",
-          "count": 10,
-          "country": "Brazil",
+          "name": "José Antonio Camacho",
+          "count": 9,
+          "country": "Spain",
           "positions": [
             "LB"
           ]
@@ -139,18 +139,18 @@
         },
         {
           "position": "ST",
-          "name": "Pelé",
-          "count": 7,
-          "country": "Brazil",
+          "name": "Ali Olwan",
+          "count": 6,
+          "country": "Jordan",
           "positions": [
             "ST"
           ]
         },
         {
           "position": "ST",
-          "name": "Ali Olwan",
+          "name": "Eldor Shomurodov",
           "count": 6,
-          "country": "Jordan",
+          "country": "Uzbekistan",
           "positions": [
             "ST"
           ]
@@ -516,7 +516,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 219
+      "count": 215
     },
     {
       "rank": 2,
@@ -558,14 +558,6 @@
       ]
     },
     {
-      "name": "Roberto Carlos",
-      "count": 13,
-      "country": "Brazil",
-      "positions": [
-        "LB"
-      ]
-    },
-    {
       "name": "Javier Zanetti",
       "count": 12,
       "country": "Argentina",
@@ -574,12 +566,11 @@
       ]
     },
     {
-      "name": "Djalma Santos",
+      "name": "Roberto Carlos",
       "count": 11,
       "country": "Brazil",
       "positions": [
-        "CB",
-        "RB"
+        "LB"
       ]
     },
     {
@@ -608,23 +599,6 @@
       ]
     },
     {
-      "name": "Pelé",
-      "count": 10,
-      "country": "Brazil",
-      "positions": [
-        "ST"
-      ]
-    },
-    {
-      "name": "Rivellino",
-      "count": 10,
-      "country": "Brazil",
-      "positions": [
-        "CM",
-        "MID"
-      ]
-    },
-    {
       "name": "Silvio Marzolini",
       "count": 10,
       "country": "Argentina",
@@ -632,20 +606,48 @@
         "CB",
         "LB"
       ]
+    },
+    {
+      "name": "Amer Jamous",
+      "count": 9,
+      "country": "Jordan",
+      "positions": [
+        "CM",
+        "MID"
+      ]
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "count": 9,
+      "country": "Portugal",
+      "positions": [
+        "LW",
+        "MID",
+        "ST"
+      ]
+    },
+    {
+      "name": "Djalma Santos",
+      "count": 9,
+      "country": "Brazil",
+      "positions": [
+        "CB",
+        "RB"
+      ]
     }
   ],
   "topWinningTeam": {
-    "country": "Brazil",
-    "count": 17
+    "country": "France",
+    "count": 15
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 68
+    "count": 65
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 52,
+      "count": 48,
       "country": "Portugal"
     },
     {
@@ -654,19 +656,19 @@
       "country": "Spain"
     },
     {
-      "coach": "Mário Zagallo",
-      "count": 38,
-      "country": "Brazil"
-    },
-    {
       "coach": "Michel Hidalgo",
       "count": 38,
       "country": "France"
     },
     {
       "coach": "Vicente Feola",
-      "count": 36,
+      "count": 32,
       "country": "Brazil"
+    },
+    {
+      "coach": "Aimé Jacquet",
+      "count": 28,
+      "country": "France"
     }
   ]
 }
