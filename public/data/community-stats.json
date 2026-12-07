@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T15:16:14.385Z",
+  "updatedAt": "2026-12-07T18:29:48.047Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-07T15:16:13.206Z",
-  "totalStarts": 246,
+  "sinceDate": "2026-09-08T18:29:46.945Z",
+  "totalStarts": 248,
   "totalWins": 72,
-  "winRate": 29.3,
+  "winRate": 29,
   "topCountriesPlaying": [
     {
       "rank": 1,
@@ -28,13 +28,13 @@
     },
     {
       "rank": 5,
-      "country": "Jordan",
+      "country": "England",
       "count": 12
     },
     {
       "rank": 6,
-      "country": "Portugal",
-      "count": 11
+      "country": "Jordan",
+      "count": 12
     }
   ],
   "topNations": [
@@ -60,13 +60,13 @@
     },
     {
       "rank": 5,
-      "country": "Jordan",
+      "country": "England",
       "count": 12
     },
     {
       "rank": 6,
-      "country": "Portugal",
-      "count": 11
+      "country": "Jordan",
+      "count": 12
     }
   ],
   "topFormations": [
@@ -268,18 +268,18 @@
         },
         {
           "position": "CM",
-          "name": "Corentin Tolisso",
+          "name": "Alan Ball",
           "count": 2,
-          "country": "France",
+          "country": "England",
           "positions": [
             "CM"
           ]
         },
         {
           "position": "CM",
-          "name": "Didi",
+          "name": "Corentin Tolisso",
           "count": 2,
-          "country": "Brazil",
+          "country": "France",
           "positions": [
             "CM"
           ]
@@ -516,12 +516,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 204
+      "count": 205
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 25
+      "count": 26
     },
     {
       "rank": 3,
@@ -646,7 +646,7 @@
     {
       "coach": "Luiz Felipe Scolari",
       "count": 44,
-      "country": "Portugal"
+      "country": "Brazil"
     },
     {
       "coach": "Luis Aragonés",
