@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-10T21:58:38.661Z",
+  "updatedAt": "2026-12-11T22:53:35.964Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-11T21:58:37.300Z",
-  "totalStarts": 248,
-  "totalWins": 72,
+  "sinceDate": "2026-09-12T22:53:34.827Z",
+  "totalStarts": 241,
+  "totalWins": 70,
   "winRate": 29,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 25
+      "count": 24
     },
     {
       "rank": 2,
       "country": "Spain",
-      "count": 21
+      "count": 20
     },
     {
       "rank": 3,
       "country": "France",
-      "count": 20
+      "count": 18
     },
     {
       "rank": 4,
@@ -41,17 +41,17 @@
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 25
+      "count": 24
     },
     {
       "rank": 2,
       "country": "Spain",
-      "count": 21
+      "count": 20
     },
     {
       "rank": 3,
       "country": "France",
-      "count": 20
+      "count": 18
     },
     {
       "rank": 4,
@@ -219,7 +219,7 @@
     },
     {
       "formation": "4-3-3",
-      "totalVotes": 28,
+      "totalVotes": 23,
       "team": [
         {
           "position": "GK",
@@ -232,9 +232,9 @@
         },
         {
           "position": "RB",
-          "name": "Benjamin Pavard",
-          "count": 3,
-          "country": "France",
+          "name": "Philipp Lahm",
+          "count": 2,
+          "country": "Germany",
           "positions": [
             "RB"
           ]
@@ -250,7 +250,7 @@
         },
         {
           "position": "CB",
-          "name": "Hilderaldo Bellini",
+          "name": "Thiago Silva",
           "count": 2,
           "country": "Brazil",
           "positions": [
@@ -259,9 +259,9 @@
         },
         {
           "position": "LB",
-          "name": "Jordi Alba",
+          "name": "Nílton Santos",
           "count": 2,
-          "country": "Spain",
+          "country": "Brazil",
           "positions": [
             "LB"
           ]
@@ -286,9 +286,9 @@
         },
         {
           "position": "RW",
-          "name": "Ousmane Dembélé",
-          "count": 4,
-          "country": "France",
+          "name": "Garrincha",
+          "count": 2,
+          "country": "Brazil",
           "positions": [
             "RW"
           ]
@@ -296,7 +296,7 @@
         {
           "position": "ST",
           "name": "Kylian Mbappé",
-          "count": 3,
+          "count": 2,
           "country": "France",
           "positions": [
             "ST"
@@ -312,32 +312,17 @@
           ]
         },
         {
-          "name": "Pelé",
-          "position": "ST",
-          "count": 3,
-          "country": "Brazil",
+          "name": "Billy Wright",
+          "position": "CB",
+          "count": 2,
+          "country": "England",
           "positions": [
-            "ST"
+            "CB",
+            "CM"
           ]
         }
       ],
       "topPlayers": [
-        {
-          "name": "Ousmane Dembélé",
-          "count": 4,
-          "country": "France",
-          "positions": [
-            "RW"
-          ]
-        },
-        {
-          "name": "Benjamin Pavard",
-          "count": 3,
-          "country": "France",
-          "positions": [
-            "RB"
-          ]
-        },
         {
           "name": "Gilmar",
           "count": 3,
@@ -347,19 +332,36 @@
           ]
         },
         {
-          "name": "Kylian Mbappé",
-          "count": 3,
-          "country": "France",
+          "name": "Alan Ball",
+          "count": 2,
+          "country": "England",
           "positions": [
-            "ST"
+            "CM"
           ]
         },
         {
-          "name": "Pelé",
-          "count": 3,
+          "name": "Billy Wright",
+          "count": 2,
+          "country": "England",
+          "positions": [
+            "CB",
+            "CM"
+          ]
+        },
+        {
+          "name": "Corentin Tolisso",
+          "count": 2,
+          "country": "France",
+          "positions": [
+            "CM"
+          ]
+        },
+        {
+          "name": "David Luiz",
+          "count": 2,
           "country": "Brazil",
           "positions": [
-            "ST"
+            "CB"
           ]
         }
       ]
@@ -516,12 +518,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 205
+      "count": 204
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 26
+      "count": 20
     },
     {
       "rank": 3,
@@ -542,7 +544,7 @@
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 20,
+      "count": 18,
       "country": "France",
       "positions": [
         "MID",
@@ -566,23 +568,6 @@
       ]
     },
     {
-      "name": "Roberto Carlos",
-      "count": 11,
-      "country": "Brazil",
-      "positions": [
-        "LB"
-      ]
-    },
-    {
-      "name": "Benjamin Pavard",
-      "count": 10,
-      "country": "France",
-      "positions": [
-        "CB",
-        "RB"
-      ]
-    },
-    {
       "name": "Florent Malouda",
       "count": 10,
       "country": "France",
@@ -596,6 +581,14 @@
       "country": "Jordan",
       "positions": [
         "GK"
+      ]
+    },
+    {
+      "name": "Roberto Carlos",
+      "count": 10,
+      "country": "Brazil",
+      "positions": [
+        "LB"
       ]
     },
     {
@@ -632,11 +625,21 @@
       "positions": [
         "GK"
       ]
+    },
+    {
+      "name": "Ihsan Haddad",
+      "count": 9,
+      "country": "Jordan",
+      "positions": [
+        "CB",
+        "LB",
+        "RB"
+      ]
     }
   ],
   "topWinningTeam": {
-    "country": "France",
-    "count": 15
+    "country": "Brazil",
+    "count": 14
   },
   "topWinningFormation": {
     "formation": "4-4-2",
@@ -646,16 +649,16 @@
     {
       "coach": "Luiz Felipe Scolari",
       "count": 44,
-      "country": "Portugal"
+      "country": "Brazil"
     },
     {
       "coach": "Luis Aragonés",
-      "count": 39,
+      "count": 37,
       "country": "Spain"
     },
     {
       "coach": "Michel Hidalgo",
-      "count": 38,
+      "count": 34,
       "country": "France"
     },
     {
