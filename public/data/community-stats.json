@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T21:35:33.004Z",
+  "updatedAt": "2026-12-13T20:55:48.263Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-13T21:35:31.822Z",
+  "sinceDate": "2026-09-14T20:55:46.966Z",
   "totalStarts": 241,
   "totalWins": 70,
   "winRate": 29,
@@ -28,12 +28,12 @@
     },
     {
       "rank": 5,
-      "country": "England",
+      "country": "Jordan",
       "count": 12
     },
     {
       "rank": 6,
-      "country": "Jordan",
+      "country": "England",
       "count": 12
     }
   ],
@@ -60,12 +60,12 @@
     },
     {
       "rank": 5,
-      "country": "England",
+      "country": "Jordan",
       "count": 12
     },
     {
       "rank": 6,
-      "country": "Jordan",
+      "country": "England",
       "count": 12
     }
   ],
@@ -649,7 +649,7 @@
     {
       "coach": "Luiz Felipe Scolari",
       "count": 44,
-      "country": "Brazil"
+      "country": "Portugal"
     },
     {
       "coach": "Luis Aragonés",
