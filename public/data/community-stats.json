@@ -1,78 +1,78 @@
 {
-  "updatedAt": "2026-12-13T20:55:48.263Z",
+  "updatedAt": "2026-12-15T00:35:32.651Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-14T20:55:46.966Z",
-  "totalStarts": 241,
-  "totalWins": 70,
-  "winRate": 29,
+  "sinceDate": "2026-09-16T00:35:31.588Z",
+  "totalStarts": 261,
+  "totalWins": 78,
+  "winRate": 29.9,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 24
+      "count": 26
     },
     {
       "rank": 2,
-      "country": "Spain",
-      "count": 20
+      "country": "France",
+      "count": 22
     },
     {
       "rank": 3,
-      "country": "France",
-      "count": 18
+      "country": "Spain",
+      "count": 22
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 14
+      "count": 17
     },
     {
       "rank": 5,
-      "country": "Jordan",
-      "count": 12
+      "country": "Portugal",
+      "count": 15
     },
     {
       "rank": 6,
       "country": "England",
-      "count": 12
+      "count": 13
     }
   ],
   "topNations": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 24
+      "count": 26
     },
     {
       "rank": 2,
-      "country": "Spain",
-      "count": 20
+      "country": "France",
+      "count": 22
     },
     {
       "rank": 3,
-      "country": "France",
-      "count": 18
+      "country": "Spain",
+      "count": 22
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 14
+      "count": 17
     },
     {
       "rank": 5,
-      "country": "Jordan",
-      "count": 12
+      "country": "Portugal",
+      "count": 15
     },
     {
       "rank": 6,
       "country": "England",
-      "count": 12
+      "count": 13
     }
   ],
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 99,
+      "totalVotes": 107,
       "team": [
         {
           "position": "GK",
@@ -86,7 +86,7 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 11,
+          "count": 14,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -103,18 +103,18 @@
         },
         {
           "position": "CB",
-          "name": "Abdallah Nasib",
-          "count": 6,
-          "country": "Jordan",
+          "name": "Ricardo Carvalho",
+          "count": 7,
+          "country": "Portugal",
           "positions": [
             "CB"
           ]
         },
         {
           "position": "LB",
-          "name": "José Antonio Camacho",
-          "count": 9,
-          "country": "Spain",
+          "name": "Silvio Marzolini",
+          "count": 10,
+          "country": "Argentina",
           "positions": [
             "LB"
           ]
@@ -158,7 +158,7 @@
         {
           "name": "Ousmane Dembélé",
           "position": "MID",
-          "count": 16,
+          "count": 18,
           "country": "France",
           "positions": [
             "MID"
@@ -167,7 +167,7 @@
         {
           "name": "Gaizka Mendieta",
           "position": "MID",
-          "count": 15,
+          "count": 16,
           "country": "Spain",
           "positions": [
             "MID"
@@ -177,7 +177,7 @@
       "topPlayers": [
         {
           "name": "Ousmane Dembélé",
-          "count": 16,
+          "count": 18,
           "country": "France",
           "positions": [
             "MID"
@@ -185,7 +185,7 @@
         },
         {
           "name": "Gaizka Mendieta",
-          "count": 15,
+          "count": 16,
           "country": "Spain",
           "positions": [
             "MID"
@@ -193,7 +193,7 @@
         },
         {
           "name": "Javier Zanetti",
-          "count": 11,
+          "count": 14,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -201,7 +201,7 @@
         },
         {
           "name": "Florent Malouda",
-          "count": 10,
+          "count": 12,
           "country": "France",
           "positions": [
             "MID"
@@ -219,7 +219,7 @@
     },
     {
       "formation": "4-3-3",
-      "totalVotes": 23,
+      "totalVotes": 24,
       "team": [
         {
           "position": "GK",
@@ -232,9 +232,9 @@
         },
         {
           "position": "RB",
-          "name": "Philipp Lahm",
+          "name": "Benjamin Pavard",
           "count": 2,
-          "country": "Germany",
+          "country": "France",
           "positions": [
             "RB"
           ]
@@ -250,18 +250,18 @@
         },
         {
           "position": "CB",
-          "name": "Thiago Silva",
+          "name": "Gerard Piqué",
           "count": 2,
-          "country": "Brazil",
+          "country": "Spain",
           "positions": [
             "CB"
           ]
         },
         {
           "position": "LB",
-          "name": "Nílton Santos",
+          "name": "Bixente Lizarazu",
           "count": 2,
-          "country": "Brazil",
+          "country": "France",
           "positions": [
             "LB"
           ]
@@ -286,9 +286,9 @@
         },
         {
           "position": "RW",
-          "name": "Garrincha",
-          "count": 2,
-          "country": "Brazil",
+          "name": "Ousmane Dembélé",
+          "count": 3,
+          "country": "France",
           "positions": [
             "RW"
           ]
@@ -304,9 +304,9 @@
         },
         {
           "position": "LW",
-          "name": "Robinho",
+          "name": "Christophe Dugarry",
           "count": 2,
-          "country": "Brazil",
+          "country": "France",
           "positions": [
             "LW"
           ]
@@ -332,11 +332,27 @@
           ]
         },
         {
+          "name": "Ousmane Dembélé",
+          "count": 3,
+          "country": "France",
+          "positions": [
+            "RW"
+          ]
+        },
+        {
           "name": "Alan Ball",
           "count": 2,
           "country": "England",
           "positions": [
             "CM"
+          ]
+        },
+        {
+          "name": "Benjamin Pavard",
+          "count": 2,
+          "country": "France",
+          "positions": [
+            "RB"
           ]
         },
         {
@@ -347,168 +363,134 @@
             "CB",
             "CM"
           ]
-        },
-        {
-          "name": "Corentin Tolisso",
-          "count": 2,
-          "country": "France",
-          "positions": [
-            "CM"
-          ]
-        },
-        {
-          "name": "David Luiz",
-          "count": 2,
-          "country": "Brazil",
-          "positions": [
-            "CB"
-          ]
         }
       ]
     },
     {
-      "formation": "5-3-2",
-      "totalVotes": 11,
+      "formation": "4-2-4",
+      "totalVotes": 12,
       "team": [
         {
           "position": "GK",
-          "name": "Antonis Minou",
-          "count": 1,
-          "country": "Greece",
+          "name": "Júlio César",
+          "count": 2,
+          "country": "Brazil",
           "positions": [
             "GK"
           ]
         },
         {
-          "position": "LB",
-          "name": "Christos Patsatzoglou",
-          "count": 1,
-          "country": "Greece",
-          "positions": [
-            "LB"
-          ]
-        },
-        {
-          "position": "CB",
-          "name": "Agustín Aranzábal",
-          "count": 1,
-          "country": "Spain",
-          "positions": [
-            "CB"
-          ]
-        },
-        {
-          "position": "CB",
-          "name": "Billy Wright",
-          "count": 1,
-          "country": "England",
-          "positions": [
-            "CB"
-          ]
-        },
-        {
-          "position": "CB",
-          "name": "Franco Baresi",
-          "count": 1,
-          "country": "Italy",
-          "positions": [
-            "CB"
-          ]
-        },
-        {
           "position": "RB",
-          "name": "Ernie Brandts",
+          "name": "Dani Alves",
           "count": 1,
-          "country": "Netherlands",
+          "country": "Brazil",
           "positions": [
             "RB"
           ]
         },
         {
-          "position": "CM",
-          "name": "David Beckham",
+          "position": "CB",
+          "name": "Aldair",
           "count": 1,
-          "country": "England",
+          "country": "Brazil",
           "positions": [
-            "CM"
+            "CB"
           ]
         },
         {
-          "position": "CM",
-          "name": "Edgar Davids",
+          "position": "CB",
+          "name": "Cafu",
           "count": 1,
-          "country": "Netherlands",
+          "country": "Brazil",
           "positions": [
-            "CM"
+            "CB"
           ]
         },
         {
-          "position": "CM",
-          "name": "Felipe Miñambres",
-          "count": 1,
-          "country": "Spain",
+          "position": "LB",
+          "name": "Roberto Carlos",
+          "count": 2,
+          "country": "Brazil",
           "positions": [
-            "CM"
+            "LB"
+          ]
+        },
+        {
+          "position": "RW",
+          "name": "Jairzinho",
+          "count": 1,
+          "country": "Brazil",
+          "positions": [
+            "RW"
           ]
         },
         {
           "position": "ST",
-          "name": "Angelos Charisteas",
+          "name": "Douglas Costa",
           "count": 1,
-          "country": "Greece",
+          "country": "Brazil",
           "positions": [
             "ST"
           ]
         },
         {
           "position": "ST",
-          "name": "Dennis Bergkamp",
+          "name": "Rivellino",
           "count": 1,
-          "country": "Netherlands",
+          "country": "Brazil",
           "positions": [
             "ST"
+          ]
+        },
+        {
+          "position": "LW",
+          "name": "Neymar",
+          "count": 2,
+          "country": "Brazil",
+          "positions": [
+            "LW"
           ]
         }
       ],
       "topPlayers": [
         {
-          "name": "Agustín Aranzábal",
-          "count": 1,
-          "country": "Spain",
-          "positions": [
-            "CB"
-          ]
-        },
-        {
-          "name": "Angelos Charisteas",
-          "count": 1,
-          "country": "Greece",
-          "positions": [
-            "ST"
-          ]
-        },
-        {
-          "name": "Antonis Minou",
-          "count": 1,
-          "country": "Greece",
+          "name": "Júlio César",
+          "count": 2,
+          "country": "Brazil",
           "positions": [
             "GK"
           ]
         },
         {
-          "name": "Billy Wright",
+          "name": "Neymar",
+          "count": 2,
+          "country": "Brazil",
+          "positions": [
+            "LW"
+          ]
+        },
+        {
+          "name": "Roberto Carlos",
+          "count": 2,
+          "country": "Brazil",
+          "positions": [
+            "LB"
+          ]
+        },
+        {
+          "name": "Aldair",
           "count": 1,
-          "country": "England",
+          "country": "Brazil",
           "positions": [
             "CB"
           ]
         },
         {
-          "name": "Christos Patsatzoglou",
+          "name": "Cafu",
           "count": 1,
-          "country": "Greece",
+          "country": "Brazil",
           "positions": [
-            "LB"
+            "CB"
           ]
         }
       ]
@@ -518,12 +500,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 204
+      "count": 221
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 20
+      "count": 22
     },
     {
       "rank": 3,
@@ -538,13 +520,13 @@
     {
       "rank": 5,
       "formation": "4-2-4",
-      "count": 2
+      "count": 3
     }
   ],
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 18,
+      "count": 21,
       "country": "France",
       "positions": [
         "MID",
@@ -553,7 +535,7 @@
     },
     {
       "name": "Gaizka Mendieta",
-      "count": 16,
+      "count": 17,
       "country": "Spain",
       "positions": [
         "MID"
@@ -561,7 +543,7 @@
     },
     {
       "name": "Javier Zanetti",
-      "count": 11,
+      "count": 15,
       "country": "Argentina",
       "positions": [
         "RB"
@@ -569,10 +551,46 @@
     },
     {
       "name": "Florent Malouda",
-      "count": 10,
+      "count": 12,
       "country": "France",
       "positions": [
         "MID"
+      ]
+    },
+    {
+      "name": "Roberto Carlos",
+      "count": 12,
+      "country": "Brazil",
+      "positions": [
+        "LB"
+      ]
+    },
+    {
+      "name": "Silvio Marzolini",
+      "count": 11,
+      "country": "Argentina",
+      "positions": [
+        "CB",
+        "LB"
+      ]
+    },
+    {
+      "name": "Benjamin Pavard",
+      "count": 10,
+      "country": "France",
+      "positions": [
+        "CB",
+        "RB"
+      ]
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "count": 10,
+      "country": "Portugal",
+      "positions": [
+        "LW",
+        "MID",
+        "ST"
       ]
     },
     {
@@ -584,11 +602,13 @@
       ]
     },
     {
-      "name": "Roberto Carlos",
+      "name": "Rivellino",
       "count": 10,
       "country": "Brazil",
       "positions": [
-        "LB"
+        "CM",
+        "MID",
+        "ST"
       ]
     },
     {
@@ -599,77 +619,41 @@
         "CM",
         "MID"
       ]
-    },
-    {
-      "name": "Djalma Santos",
-      "count": 9,
-      "country": "Brazil",
-      "positions": [
-        "CB",
-        "RB"
-      ]
-    },
-    {
-      "name": "Garrincha",
-      "count": 9,
-      "country": "Brazil",
-      "positions": [
-        "MID",
-        "RW"
-      ]
-    },
-    {
-      "name": "Gilmar",
-      "count": 9,
-      "country": "Brazil",
-      "positions": [
-        "GK"
-      ]
-    },
-    {
-      "name": "Ihsan Haddad",
-      "count": 9,
-      "country": "Jordan",
-      "positions": [
-        "CB",
-        "LB",
-        "RB"
-      ]
     }
   ],
   "topWinningTeam": {
     "country": "Brazil",
-    "count": 14
+    "count": 15
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 62
+    "count": 70
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 44,
-      "country": "Portugal"
+      "count": 52,
+      "country": "Brazil"
     },
     {
       "coach": "Luis Aragonés",
-      "count": 37,
+      "count": 38,
       "country": "Spain"
     },
     {
       "coach": "Michel Hidalgo",
-      "count": 34,
+      "count": 38,
       "country": "France"
     },
     {
       "coach": "Vicente Feola",
-      "count": 32,
+      "count": 35,
       "country": "Brazil"
     },
     {
-      "coach": "Aimé Jacquet",
-      "count": 28,
-      "country": "France"
+      "coach": "César Luis Menotti",
+      "count": 30,
+      "country": "Argentina"
     }
   ]
 }
