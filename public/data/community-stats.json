@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T00:35:32.651Z",
+  "updatedAt": "2026-12-16T01:55:19.532Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-16T00:35:31.588Z",
+  "sinceDate": "2026-09-17T01:55:18.656Z",
   "totalStarts": 261,
   "totalWins": 78,
   "winRate": 29.9,
@@ -633,7 +633,7 @@
     {
       "coach": "Luiz Felipe Scolari",
       "count": 52,
-      "country": "Brazil"
+      "country": "Portugal"
     },
     {
       "coach": "Luis Aragonés",
