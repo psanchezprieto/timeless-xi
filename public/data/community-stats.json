@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-16T01:55:19.532Z",
+  "updatedAt": "2026-12-16T16:42:55.756Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-17T01:55:18.656Z",
-  "totalStarts": 261,
-  "totalWins": 78,
-  "winRate": 29.9,
+  "sinceDate": "2026-09-17T16:42:54.608Z",
+  "totalStarts": 243,
+  "totalWins": 73,
+  "winRate": 30,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 26
+      "count": 23
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "country": "Spain",
-      "count": 22
+      "count": 21
     },
     {
       "rank": 4,
@@ -29,19 +29,19 @@
     {
       "rank": 5,
       "country": "Portugal",
-      "count": 15
+      "count": 14
     },
     {
       "rank": 6,
-      "country": "England",
-      "count": 13
+      "country": "Jordan",
+      "count": 12
     }
   ],
   "topNations": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 26
+      "count": 23
     },
     {
       "rank": 2,
@@ -51,7 +51,7 @@
     {
       "rank": 3,
       "country": "Spain",
-      "count": 22
+      "count": 21
     },
     {
       "rank": 4,
@@ -61,18 +61,18 @@
     {
       "rank": 5,
       "country": "Portugal",
-      "count": 15
+      "count": 14
     },
     {
       "rank": 6,
-      "country": "England",
-      "count": 13
+      "country": "Jordan",
+      "count": 12
     }
   ],
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 107,
+      "totalVotes": 104,
       "team": [
         {
           "position": "GK",
@@ -94,18 +94,18 @@
         },
         {
           "position": "CB",
-          "name": "Hilderaldo Bellini",
-          "count": 7,
-          "country": "Brazil",
+          "name": "Abdallah Nasib",
+          "count": 6,
+          "country": "Jordan",
           "positions": [
             "CB"
           ]
         },
         {
           "position": "CB",
-          "name": "Ricardo Carvalho",
-          "count": 7,
-          "country": "Portugal",
+          "name": "Hilderaldo Bellini",
+          "count": 6,
+          "country": "Brazil",
           "positions": [
             "CB"
           ]
@@ -130,9 +130,9 @@
         },
         {
           "position": "CM",
-          "name": "Andrés Iniesta",
+          "name": "Dostonbek Khamdamov",
           "count": 5,
-          "country": "Spain",
+          "country": "Uzbekistan",
           "positions": [
             "CM"
           ]
@@ -167,7 +167,7 @@
         {
           "name": "Gaizka Mendieta",
           "position": "MID",
-          "count": 16,
+          "count": 15,
           "country": "Spain",
           "positions": [
             "MID"
@@ -185,7 +185,7 @@
         },
         {
           "name": "Gaizka Mendieta",
-          "count": 16,
+          "count": 15,
           "country": "Spain",
           "positions": [
             "MID"
@@ -500,12 +500,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 221
+      "count": 204
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 22
+      "count": 21
     },
     {
       "rank": 3,
@@ -535,7 +535,7 @@
     },
     {
       "name": "Gaizka Mendieta",
-      "count": 17,
+      "count": 16,
       "country": "Spain",
       "positions": [
         "MID"
@@ -559,7 +559,7 @@
     },
     {
       "name": "Roberto Carlos",
-      "count": 12,
+      "count": 11,
       "country": "Brazil",
       "positions": [
         "LB"
@@ -584,31 +584,11 @@
       ]
     },
     {
-      "name": "Cristiano Ronaldo",
-      "count": 10,
-      "country": "Portugal",
-      "positions": [
-        "LW",
-        "MID",
-        "ST"
-      ]
-    },
-    {
       "name": "Nour Bani Attiah",
       "count": 10,
       "country": "Jordan",
       "positions": [
         "GK"
-      ]
-    },
-    {
-      "name": "Rivellino",
-      "count": 10,
-      "country": "Brazil",
-      "positions": [
-        "CM",
-        "MID",
-        "ST"
       ]
     },
     {
@@ -619,26 +599,40 @@
         "CM",
         "MID"
       ]
+    },
+    {
+      "name": "Bernardo Silva",
+      "count": 9,
+      "country": "Portugal",
+      "positions": [
+        "MID",
+        "RW"
+      ]
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "count": 9,
+      "country": "Portugal",
+      "positions": [
+        "LW",
+        "MID",
+        "ST"
+      ]
     }
   ],
   "topWinningTeam": {
-    "country": "Brazil",
+    "country": "France",
     "count": 15
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 70
+    "count": 65
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 52,
+      "count": 46,
       "country": "Portugal"
-    },
-    {
-      "coach": "Luis Aragonés",
-      "count": 38,
-      "country": "Spain"
     },
     {
       "coach": "Michel Hidalgo",
@@ -646,14 +640,19 @@
       "country": "France"
     },
     {
-      "coach": "Vicente Feola",
-      "count": 35,
-      "country": "Brazil"
+      "coach": "Luis Aragonés",
+      "count": 36,
+      "country": "Spain"
     },
     {
       "coach": "César Luis Menotti",
       "count": 30,
       "country": "Argentina"
+    },
+    {
+      "coach": "Vicente Feola",
+      "count": 29,
+      "country": "Brazil"
     }
   ]
 }
