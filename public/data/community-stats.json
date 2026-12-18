@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-17T12:24:25.178Z",
+  "updatedAt": "2026-12-18T11:59:41.171Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-18T12:24:24.123Z",
-  "totalStarts": 189,
-  "totalWins": 70,
-  "winRate": 37,
+  "sinceDate": "2026-09-19T11:59:40.042Z",
+  "totalStarts": 181,
+  "totalWins": 66,
+  "winRate": 36.5,
   "topCountriesPlaying": [
     {
       "rank": 1,
-      "country": "France",
-      "count": 21
+      "country": "Brazil",
+      "count": 20
     },
     {
       "rank": 2,
-      "country": "Brazil",
+      "country": "France",
       "count": 20
     },
     {
       "rank": 3,
       "country": "Spain",
-      "count": 18
+      "count": 17
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 16
+      "count": 15
     },
     {
       "rank": 5,
       "country": "Portugal",
-      "count": 13
+      "count": 12
     },
     {
       "rank": 6,
@@ -40,28 +40,28 @@
   "topNations": [
     {
       "rank": 1,
-      "country": "France",
-      "count": 21
+      "country": "Brazil",
+      "count": 20
     },
     {
       "rank": 2,
-      "country": "Brazil",
+      "country": "France",
       "count": 20
     },
     {
       "rank": 3,
       "country": "Spain",
-      "count": 18
+      "count": 17
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 16
+      "count": 15
     },
     {
       "rank": 5,
       "country": "Portugal",
-      "count": 13
+      "count": 12
     },
     {
       "rank": 6,
@@ -72,7 +72,7 @@
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 90,
+      "totalVotes": 87,
       "team": [
         {
           "position": "GK",
@@ -86,7 +86,7 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 13,
+          "count": 12,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -158,17 +158,17 @@
         {
           "name": "Ousmane Dembélé",
           "position": "MID",
-          "count": 17,
+          "count": 16,
           "country": "France",
           "positions": [
             "MID"
           ]
         },
         {
-          "name": "Gaizka Mendieta",
+          "name": "Florent Malouda",
           "position": "MID",
-          "count": 12,
-          "country": "Spain",
+          "count": 11,
+          "country": "France",
           "positions": [
             "MID"
           ]
@@ -177,7 +177,7 @@
       "topPlayers": [
         {
           "name": "Ousmane Dembélé",
-          "count": 17,
+          "count": 16,
           "country": "France",
           "positions": [
             "MID"
@@ -185,24 +185,24 @@
         },
         {
           "name": "Javier Zanetti",
-          "count": 13,
+          "count": 12,
           "country": "Argentina",
           "positions": [
             "RB"
           ]
         },
         {
-          "name": "Gaizka Mendieta",
-          "count": 12,
-          "country": "Spain",
+          "name": "Florent Malouda",
+          "count": 11,
+          "country": "France",
           "positions": [
             "MID"
           ]
         },
         {
-          "name": "Florent Malouda",
+          "name": "Gaizka Mendieta",
           "count": 11,
-          "country": "France",
+          "country": "Spain",
           "positions": [
             "MID"
           ]
@@ -500,7 +500,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 153
+      "count": 145
     },
     {
       "rank": 2,
@@ -526,7 +526,7 @@
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 20,
+      "count": 19,
       "country": "France",
       "positions": [
         "MID",
@@ -535,7 +535,7 @@
     },
     {
       "name": "Javier Zanetti",
-      "count": 14,
+      "count": 13,
       "country": "Argentina",
       "positions": [
         "RB"
@@ -543,7 +543,7 @@
     },
     {
       "name": "Gaizka Mendieta",
-      "count": 13,
+      "count": 12,
       "country": "Spain",
       "positions": [
         "MID"
@@ -576,20 +576,11 @@
     },
     {
       "name": "Benjamin Pavard",
-      "count": 9,
+      "count": 8,
       "country": "France",
       "positions": [
         "CB",
         "RB"
-      ]
-    },
-    {
-      "name": "Ángel Di María",
-      "count": 8,
-      "country": "Argentina",
-      "positions": [
-        "LW",
-        "MID"
       ]
     },
     {
@@ -602,22 +593,30 @@
       ]
     },
     {
-      "name": "Cristiano Ronaldo",
-      "count": 8,
-      "country": "Portugal",
-      "positions": [
-        "LW",
-        "MID",
-        "ST"
-      ]
-    },
-    {
       "name": "Djalma Santos",
       "count": 8,
       "country": "Brazil",
       "positions": [
         "CB",
         "RB"
+      ]
+    },
+    {
+      "name": "Amer Jamous",
+      "count": 7,
+      "country": "Jordan",
+      "positions": [
+        "CM",
+        "MID"
+      ]
+    },
+    {
+      "name": "Ángel Di María",
+      "count": 7,
+      "country": "Argentina",
+      "positions": [
+        "LW",
+        "MID"
       ]
     }
   ],
@@ -627,32 +626,32 @@
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 62
+    "count": 58
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 44,
+      "count": 42,
       "country": "Portugal"
     },
     {
       "coach": "Michel Hidalgo",
-      "count": 36,
+      "count": 34,
       "country": "France"
     },
     {
       "coach": "Luis Aragonés",
-      "count": 30,
+      "count": 28,
       "country": "Spain"
     },
     {
       "coach": "Aimé Jacquet",
-      "count": 28,
+      "count": 26,
       "country": "France"
     },
     {
       "coach": "César Luis Menotti",
-      "count": 28,
+      "count": 26,
       "country": "Argentina"
     }
   ]
