@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T11:59:41.171Z",
+  "updatedAt": "2026-12-19T11:30:08.138Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-19T11:59:40.042Z",
-  "totalStarts": 181,
-  "totalWins": 66,
-  "winRate": 36.5,
+  "sinceDate": "2026-09-20T11:30:06.673Z",
+  "totalStarts": 180,
+  "totalWins": 65,
+  "winRate": 36.1,
   "topCountriesPlaying": [
     {
       "rank": 1,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 15
+      "count": 14
     },
     {
       "rank": 5,
@@ -56,7 +56,7 @@
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 15
+      "count": 14
     },
     {
       "rank": 5,
@@ -72,7 +72,7 @@
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 87,
+      "totalVotes": 85,
       "team": [
         {
           "position": "GK",
@@ -86,7 +86,7 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 12,
+          "count": 11,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -113,7 +113,7 @@
         {
           "position": "LB",
           "name": "Silvio Marzolini",
-          "count": 10,
+          "count": 9,
           "country": "Argentina",
           "positions": [
             "LB"
@@ -184,14 +184,6 @@
           ]
         },
         {
-          "name": "Javier Zanetti",
-          "count": 12,
-          "country": "Argentina",
-          "positions": [
-            "RB"
-          ]
-        },
-        {
           "name": "Florent Malouda",
           "count": 11,
           "country": "France",
@@ -208,8 +200,16 @@
           ]
         },
         {
+          "name": "Javier Zanetti",
+          "count": 11,
+          "country": "Argentina",
+          "positions": [
+            "RB"
+          ]
+        },
+        {
           "name": "Silvio Marzolini",
-          "count": 10,
+          "count": 9,
           "country": "Argentina",
           "positions": [
             "LB"
@@ -500,7 +500,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 145
+      "count": 144
     },
     {
       "rank": 2,
@@ -534,19 +534,19 @@
       ]
     },
     {
-      "name": "Javier Zanetti",
-      "count": 13,
-      "country": "Argentina",
-      "positions": [
-        "RB"
-      ]
-    },
-    {
       "name": "Gaizka Mendieta",
       "count": 12,
       "country": "Spain",
       "positions": [
         "MID"
+      ]
+    },
+    {
+      "name": "Javier Zanetti",
+      "count": 12,
+      "country": "Argentina",
+      "positions": [
+        "RB"
       ]
     },
     {
@@ -558,19 +558,19 @@
       ]
     },
     {
-      "name": "Silvio Marzolini",
-      "count": 11,
-      "country": "Argentina",
-      "positions": [
-        "CB",
-        "LB"
-      ]
-    },
-    {
       "name": "Roberto Carlos",
       "count": 10,
       "country": "Brazil",
       "positions": [
+        "LB"
+      ]
+    },
+    {
+      "name": "Silvio Marzolini",
+      "count": 10,
+      "country": "Argentina",
+      "positions": [
+        "CB",
         "LB"
       ]
     },
@@ -626,13 +626,13 @@
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 58
+    "count": 57
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
       "count": 42,
-      "country": "Portugal"
+      "country": "Brazil"
     },
     {
       "coach": "Michel Hidalgo",
@@ -650,9 +650,9 @@
       "country": "France"
     },
     {
-      "coach": "César Luis Menotti",
-      "count": 26,
-      "country": "Argentina"
+      "coach": "Bobby Robson",
+      "count": 25,
+      "country": "England"
     }
   ]
 }
