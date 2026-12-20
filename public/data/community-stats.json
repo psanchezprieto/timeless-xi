@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T11:30:08.138Z",
+  "updatedAt": "2026-12-20T11:39:42.429Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-20T11:30:06.673Z",
-  "totalStarts": 180,
-  "totalWins": 65,
-  "winRate": 36.1,
+  "sinceDate": "2026-09-21T11:39:41.327Z",
+  "totalStarts": 190,
+  "totalWins": 61,
+  "winRate": 32.1,
   "topCountriesPlaying": [
     {
       "rank": 1,
@@ -29,7 +29,7 @@
     {
       "rank": 5,
       "country": "Portugal",
-      "count": 12
+      "count": 11
     },
     {
       "rank": 6,
@@ -61,7 +61,7 @@
     {
       "rank": 5,
       "country": "Portugal",
-      "count": 12
+      "count": 11
     },
     {
       "rank": 6,
@@ -103,9 +103,9 @@
         },
         {
           "position": "CB",
-          "name": "Bruno Alves",
+          "name": "Djalma Santos",
           "count": 5,
-          "country": "Portugal",
+          "country": "Brazil",
           "positions": [
             "CB"
           ]
@@ -113,7 +113,7 @@
         {
           "position": "LB",
           "name": "Silvio Marzolini",
-          "count": 9,
+          "count": 8,
           "country": "Argentina",
           "positions": [
             "LB"
@@ -139,18 +139,18 @@
         },
         {
           "position": "ST",
-          "name": "Eldor Shomurodov",
+          "name": "David Villa",
           "count": 5,
-          "country": "Uzbekistan",
+          "country": "Spain",
           "positions": [
             "ST"
           ]
         },
         {
           "position": "ST",
-          "name": "Emilio Butragueño",
+          "name": "Eldor Shomurodov",
           "count": 5,
-          "country": "Spain",
+          "country": "Uzbekistan",
           "positions": [
             "ST"
           ]
@@ -167,7 +167,7 @@
         {
           "name": "Florent Malouda",
           "position": "MID",
-          "count": 11,
+          "count": 12,
           "country": "France",
           "positions": [
             "MID"
@@ -185,7 +185,7 @@
         },
         {
           "name": "Florent Malouda",
-          "count": 11,
+          "count": 12,
           "country": "France",
           "positions": [
             "MID"
@@ -209,7 +209,7 @@
         },
         {
           "name": "Silvio Marzolini",
-          "count": 9,
+          "count": 8,
           "country": "Argentina",
           "positions": [
             "LB"
@@ -500,7 +500,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 144
+      "count": 154
     },
     {
       "rank": 2,
@@ -534,6 +534,14 @@
       ]
     },
     {
+      "name": "Florent Malouda",
+      "count": 12,
+      "country": "France",
+      "positions": [
+        "MID"
+      ]
+    },
+    {
       "name": "Gaizka Mendieta",
       "count": 12,
       "country": "Spain",
@@ -550,14 +558,6 @@
       ]
     },
     {
-      "name": "Florent Malouda",
-      "count": 11,
-      "country": "France",
-      "positions": [
-        "MID"
-      ]
-    },
-    {
       "name": "Roberto Carlos",
       "count": 10,
       "country": "Brazil",
@@ -566,8 +566,17 @@
       ]
     },
     {
+      "name": "Djalma Santos",
+      "count": 9,
+      "country": "Brazil",
+      "positions": [
+        "CB",
+        "RB"
+      ]
+    },
+    {
       "name": "Silvio Marzolini",
-      "count": 10,
+      "count": 9,
       "country": "Argentina",
       "positions": [
         "CB",
@@ -590,15 +599,6 @@
       "positions": [
         "MID",
         "RW"
-      ]
-    },
-    {
-      "name": "Djalma Santos",
-      "count": 8,
-      "country": "Brazil",
-      "positions": [
-        "CB",
-        "RB"
       ]
     },
     {
@@ -626,12 +626,12 @@
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 57
+    "count": 53
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 42,
+      "count": 36,
       "country": "Brazil"
     },
     {
@@ -641,18 +641,18 @@
     },
     {
       "coach": "Luis Aragonés",
-      "count": 28,
-      "country": "Spain"
-    },
-    {
-      "coach": "Aimé Jacquet",
       "count": 26,
-      "country": "France"
+      "country": "Spain"
     },
     {
       "coach": "Bobby Robson",
       "count": 25,
       "country": "England"
+    },
+    {
+      "coach": "Vicente Feola",
+      "count": 25,
+      "country": "Brazil"
     }
   ]
 }
