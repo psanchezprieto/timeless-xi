@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T11:39:42.429Z",
+  "updatedAt": "2026-12-21T14:16:54.828Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-21T11:39:41.327Z",
+  "sinceDate": "2026-09-22T14:16:53.838Z",
   "totalStarts": 190,
   "totalWins": 61,
   "winRate": 32.1,
@@ -28,12 +28,12 @@
     },
     {
       "rank": 5,
-      "country": "Portugal",
+      "country": "England",
       "count": 11
     },
     {
       "rank": 6,
-      "country": "England",
+      "country": "Portugal",
       "count": 11
     }
   ],
@@ -60,12 +60,12 @@
     },
     {
       "rank": 5,
-      "country": "Portugal",
+      "country": "England",
       "count": 11
     },
     {
       "rank": 6,
-      "country": "England",
+      "country": "Portugal",
       "count": 11
     }
   ],
