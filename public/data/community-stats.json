@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23T13:07:52.200Z",
+  "updatedAt": "2026-12-24T13:16:04.007Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-24T13:07:51.386Z",
-  "totalStarts": 190,
-  "totalWins": 61,
-  "winRate": 32.1,
+  "sinceDate": "2026-09-25T13:16:03.044Z",
+  "totalStarts": 205,
+  "totalWins": 63,
+  "winRate": 30.7,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 20
+      "count": 21
     },
     {
       "rank": 2,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 14
+      "count": 15
     },
     {
       "rank": 5,
@@ -41,7 +41,7 @@
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 20
+      "count": 21
     },
     {
       "rank": 2,
@@ -56,7 +56,7 @@
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 14
+      "count": 15
     },
     {
       "rank": 5,
@@ -72,7 +72,7 @@
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 85,
+      "totalVotes": 88,
       "team": [
         {
           "position": "GK",
@@ -86,10 +86,19 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 11,
+          "count": 12,
           "country": "Argentina",
           "positions": [
             "RB"
+          ]
+        },
+        {
+          "position": "CB",
+          "name": "Djalma Santos",
+          "count": 6,
+          "country": "Brazil",
+          "positions": [
+            "CB"
           ]
         },
         {
@@ -102,19 +111,10 @@
           ]
         },
         {
-          "position": "CB",
-          "name": "Djalma Santos",
-          "count": 5,
-          "country": "Brazil",
-          "positions": [
-            "CB"
-          ]
-        },
-        {
           "position": "LB",
-          "name": "Silvio Marzolini",
+          "name": "Roberto Carlos",
           "count": 8,
-          "country": "Argentina",
+          "country": "Brazil",
           "positions": [
             "LB"
           ]
@@ -139,18 +139,18 @@
         },
         {
           "position": "ST",
-          "name": "David Villa",
-          "count": 5,
-          "country": "Spain",
+          "name": "Lionel Messi",
+          "count": 6,
+          "country": "Argentina",
           "positions": [
             "ST"
           ]
         },
         {
           "position": "ST",
-          "name": "Eldor Shomurodov",
+          "name": "David Villa",
           "count": 5,
-          "country": "Uzbekistan",
+          "country": "Spain",
           "positions": [
             "ST"
           ]
@@ -192,6 +192,14 @@
           ]
         },
         {
+          "name": "Javier Zanetti",
+          "count": 12,
+          "country": "Argentina",
+          "positions": [
+            "RB"
+          ]
+        },
+        {
           "name": "Gaizka Mendieta",
           "count": 11,
           "country": "Spain",
@@ -200,18 +208,11 @@
           ]
         },
         {
-          "name": "Javier Zanetti",
-          "count": 11,
-          "country": "Argentina",
-          "positions": [
-            "RB"
-          ]
-        },
-        {
           "name": "Silvio Marzolini",
-          "count": 8,
+          "count": 9,
           "country": "Argentina",
           "positions": [
+            "CB",
             "LB"
           ]
         }
@@ -500,7 +501,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 154
+      "count": 169
     },
     {
       "rank": 2,
@@ -534,6 +535,14 @@
       ]
     },
     {
+      "name": "Javier Zanetti",
+      "count": 13,
+      "country": "Argentina",
+      "positions": [
+        "RB"
+      ]
+    },
+    {
       "name": "Florent Malouda",
       "count": 12,
       "country": "France",
@@ -550,16 +559,8 @@
       ]
     },
     {
-      "name": "Javier Zanetti",
-      "count": 12,
-      "country": "Argentina",
-      "positions": [
-        "RB"
-      ]
-    },
-    {
       "name": "Roberto Carlos",
-      "count": 10,
+      "count": 11,
       "country": "Brazil",
       "positions": [
         "LB"
@@ -567,7 +568,7 @@
     },
     {
       "name": "Djalma Santos",
-      "count": 9,
+      "count": 10,
       "country": "Brazil",
       "positions": [
         "CB",
@@ -626,7 +627,7 @@
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 53
+    "count": 55
   },
   "topCoaches": [
     {
@@ -640,19 +641,19 @@
       "country": "France"
     },
     {
+      "coach": "Vicente Feola",
+      "count": 27,
+      "country": "Brazil"
+    },
+    {
+      "coach": "César Luis Menotti",
+      "count": 26,
+      "country": "Argentina"
+    },
+    {
       "coach": "Luis Aragonés",
       "count": 26,
       "country": "Spain"
-    },
-    {
-      "coach": "Bobby Robson",
-      "count": 25,
-      "country": "England"
-    },
-    {
-      "coach": "Vicente Feola",
-      "count": 25,
-      "country": "Brazil"
     }
   ]
 }
