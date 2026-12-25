@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T13:16:04.007Z",
+  "updatedAt": "2026-12-25T13:04:41.644Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-25T13:16:03.044Z",
-  "totalStarts": 205,
-  "totalWins": 63,
-  "winRate": 30.7,
+  "sinceDate": "2026-09-26T13:04:40.813Z",
+  "totalStarts": 207,
+  "totalWins": 64,
+  "winRate": 30.9,
   "topCountriesPlaying": [
     {
       "rank": 1,
@@ -28,12 +28,12 @@
     },
     {
       "rank": 5,
-      "country": "England",
+      "country": "Portugal",
       "count": 11
     },
     {
       "rank": 6,
-      "country": "Portugal",
+      "country": "England",
       "count": 11
     }
   ],
@@ -60,12 +60,12 @@
     },
     {
       "rank": 5,
-      "country": "England",
+      "country": "Portugal",
       "count": 11
     },
     {
       "rank": 6,
-      "country": "Portugal",
+      "country": "England",
       "count": 11
     }
   ],
@@ -501,7 +501,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 169
+      "count": 171
     },
     {
       "rank": 2,
@@ -627,13 +627,13 @@
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 55
+    "count": 56
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
       "count": 36,
-      "country": "Brazil"
+      "country": "Portugal"
     },
     {
       "coach": "Michel Hidalgo",
