@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27T12:41:29.296Z",
+  "updatedAt": "2026-12-28T15:37:49.574Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-28T12:41:28.366Z",
-  "totalStarts": 207,
-  "totalWins": 64,
-  "winRate": 30.9,
+  "sinceDate": "2026-09-29T15:37:48.577Z",
+  "totalStarts": 214,
+  "totalWins": 58,
+  "winRate": 27.1,
   "topCountriesPlaying": [
     {
       "rank": 1,
@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "country": "France",
-      "count": 20
+      "count": 18
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 15
+      "count": 14
     },
     {
       "rank": 5,
@@ -46,7 +46,7 @@
     {
       "rank": 2,
       "country": "France",
-      "count": 20
+      "count": 18
     },
     {
       "rank": 3,
@@ -56,7 +56,7 @@
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 15
+      "count": 14
     },
     {
       "rank": 5,
@@ -72,13 +72,13 @@
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 88,
+      "totalVotes": 85,
       "team": [
         {
           "position": "GK",
-          "name": "Nour Bani Attiah",
+          "name": "Botirali Ergashev",
           "count": 7,
-          "country": "Jordan",
+          "country": "Uzbekistan",
           "positions": [
             "GK"
           ]
@@ -86,7 +86,7 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 12,
+          "count": 11,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -94,18 +94,18 @@
         },
         {
           "position": "CB",
-          "name": "Djalma Santos",
-          "count": 6,
-          "country": "Brazil",
+          "name": "Abdukodir Khusanov",
+          "count": 5,
+          "country": "Uzbekistan",
           "positions": [
             "CB"
           ]
         },
         {
           "position": "CB",
-          "name": "Abdukodir Khusanov",
+          "name": "Djalma Santos",
           "count": 5,
-          "country": "Uzbekistan",
+          "country": "Brazil",
           "positions": [
             "CB"
           ]
@@ -139,18 +139,18 @@
         },
         {
           "position": "ST",
-          "name": "Lionel Messi",
+          "name": "Eldor Shomurodov",
           "count": 6,
-          "country": "Argentina",
+          "country": "Uzbekistan",
           "positions": [
             "ST"
           ]
         },
         {
           "position": "ST",
-          "name": "David Villa",
-          "count": 5,
-          "country": "Spain",
+          "name": "Jaime Moreno",
+          "count": 6,
+          "country": "Bolivia",
           "positions": [
             "ST"
           ]
@@ -158,7 +158,7 @@
         {
           "name": "Ousmane Dembélé",
           "position": "MID",
-          "count": 16,
+          "count": 15,
           "country": "France",
           "positions": [
             "MID"
@@ -167,7 +167,7 @@
         {
           "name": "Florent Malouda",
           "position": "MID",
-          "count": 12,
+          "count": 11,
           "country": "France",
           "positions": [
             "MID"
@@ -177,7 +177,7 @@
       "topPlayers": [
         {
           "name": "Ousmane Dembélé",
-          "count": 16,
+          "count": 15,
           "country": "France",
           "positions": [
             "MID"
@@ -185,18 +185,10 @@
         },
         {
           "name": "Florent Malouda",
-          "count": 12,
+          "count": 11,
           "country": "France",
           "positions": [
             "MID"
-          ]
-        },
-        {
-          "name": "Javier Zanetti",
-          "count": 12,
-          "country": "Argentina",
-          "positions": [
-            "RB"
           ]
         },
         {
@@ -208,11 +200,18 @@
           ]
         },
         {
-          "name": "Silvio Marzolini",
-          "count": 9,
+          "name": "Javier Zanetti",
+          "count": 11,
           "country": "Argentina",
           "positions": [
-            "CB",
+            "RB"
+          ]
+        },
+        {
+          "name": "Roberto Carlos",
+          "count": 8,
+          "country": "Brazil",
+          "positions": [
             "LB"
           ]
         }
@@ -220,7 +219,7 @@
     },
     {
       "formation": "4-3-3",
-      "totalVotes": 24,
+      "totalVotes": 23,
       "team": [
         {
           "position": "GK",
@@ -278,27 +277,27 @@
         },
         {
           "position": "CM",
-          "name": "Corentin Tolisso",
+          "name": "Didi",
           "count": 2,
-          "country": "France",
+          "country": "Brazil",
           "positions": [
             "CM"
           ]
         },
         {
           "position": "RW",
-          "name": "Ousmane Dembélé",
-          "count": 3,
-          "country": "France",
+          "name": "Garrincha",
+          "count": 2,
+          "country": "Brazil",
           "positions": [
             "RW"
           ]
         },
         {
           "position": "ST",
-          "name": "Kylian Mbappé",
+          "name": "Pelé",
           "count": 2,
-          "country": "France",
+          "country": "Brazil",
           "positions": [
             "ST"
           ]
@@ -333,14 +332,6 @@
           ]
         },
         {
-          "name": "Ousmane Dembélé",
-          "count": 3,
-          "country": "France",
-          "positions": [
-            "RW"
-          ]
-        },
-        {
           "name": "Alan Ball",
           "count": 2,
           "country": "England",
@@ -363,6 +354,14 @@
           "positions": [
             "CB",
             "CM"
+          ]
+        },
+        {
+          "name": "Bixente Lizarazu",
+          "count": 2,
+          "country": "France",
+          "positions": [
+            "LB"
           ]
         }
       ]
@@ -501,12 +500,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 171
+      "count": 180
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 21
+      "count": 19
     },
     {
       "rank": 3,
@@ -527,7 +526,7 @@
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 19,
+      "count": 17,
       "country": "France",
       "positions": [
         "MID",
@@ -535,8 +534,16 @@
       ]
     },
     {
+      "name": "Gaizka Mendieta",
+      "count": 12,
+      "country": "Spain",
+      "positions": [
+        "MID"
+      ]
+    },
+    {
       "name": "Javier Zanetti",
-      "count": 13,
+      "count": 12,
       "country": "Argentina",
       "positions": [
         "RB"
@@ -544,16 +551,8 @@
     },
     {
       "name": "Florent Malouda",
-      "count": 12,
+      "count": 11,
       "country": "France",
-      "positions": [
-        "MID"
-      ]
-    },
-    {
-      "name": "Gaizka Mendieta",
-      "count": 12,
-      "country": "Spain",
       "positions": [
         "MID"
       ]
@@ -568,26 +567,8 @@
     },
     {
       "name": "Djalma Santos",
-      "count": 10,
-      "country": "Brazil",
-      "positions": [
-        "CB",
-        "RB"
-      ]
-    },
-    {
-      "name": "Silvio Marzolini",
       "count": 9,
-      "country": "Argentina",
-      "positions": [
-        "CB",
-        "LB"
-      ]
-    },
-    {
-      "name": "Benjamin Pavard",
-      "count": 8,
-      "country": "France",
+      "country": "Brazil",
       "positions": [
         "CB",
         "RB"
@@ -603,6 +584,33 @@
       ]
     },
     {
+      "name": "Paco Gento",
+      "count": 8,
+      "country": "Spain",
+      "positions": [
+        "MID"
+      ]
+    },
+    {
+      "name": "Rivellino",
+      "count": 8,
+      "country": "Brazil",
+      "positions": [
+        "CM",
+        "MID",
+        "ST"
+      ]
+    },
+    {
+      "name": "Silvio Marzolini",
+      "count": 8,
+      "country": "Argentina",
+      "positions": [
+        "CB",
+        "LB"
+      ]
+    },
+    {
       "name": "Amer Jamous",
       "count": 7,
       "country": "Jordan",
@@ -610,24 +618,15 @@
         "CM",
         "MID"
       ]
-    },
-    {
-      "name": "Ángel Di María",
-      "count": 7,
-      "country": "Argentina",
-      "positions": [
-        "LW",
-        "MID"
-      ]
     }
   ],
   "topWinningTeam": {
     "country": "France",
-    "count": 15
+    "count": 13
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 56
+    "count": 53
   },
   "topCoaches": [
     {
@@ -637,7 +636,7 @@
     },
     {
       "coach": "Michel Hidalgo",
-      "count": 34,
+      "count": 30,
       "country": "France"
     },
     {
@@ -646,14 +645,14 @@
       "country": "Brazil"
     },
     {
-      "coach": "César Luis Menotti",
-      "count": 26,
-      "country": "Argentina"
-    },
-    {
       "coach": "Luis Aragonés",
       "count": 26,
       "country": "Spain"
+    },
+    {
+      "coach": "César Luis Menotti",
+      "count": 24,
+      "country": "Argentina"
     }
   ]
 }
