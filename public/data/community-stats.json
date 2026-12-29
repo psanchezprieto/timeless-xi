@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T15:37:49.574Z",
+  "updatedAt": "2026-12-29T14:34:41.870Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-29T15:37:48.577Z",
-  "totalStarts": 214,
-  "totalWins": 58,
-  "winRate": 27.1,
+  "sinceDate": "2026-09-30T14:34:40.828Z",
+  "totalStarts": 212,
+  "totalWins": 55,
+  "winRate": 25.9,
   "topCountriesPlaying": [
     {
       "rank": 1,
@@ -13,18 +13,18 @@
     },
     {
       "rank": 2,
-      "country": "France",
-      "count": 18
+      "country": "Spain",
+      "count": 17
     },
     {
       "rank": 3,
-      "country": "Spain",
+      "country": "France",
       "count": 17
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 14
+      "count": 13
     },
     {
       "rank": 5,
@@ -45,18 +45,18 @@
     },
     {
       "rank": 2,
-      "country": "France",
-      "count": 18
+      "country": "Spain",
+      "count": 17
     },
     {
       "rank": 3,
-      "country": "Spain",
+      "country": "France",
       "count": 17
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 14
+      "count": 13
     },
     {
       "rank": 5,
@@ -72,7 +72,7 @@
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 85,
+      "totalVotes": 83,
       "team": [
         {
           "position": "GK",
@@ -86,7 +86,7 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 11,
+          "count": 10,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -158,7 +158,7 @@
         {
           "name": "Ousmane Dembélé",
           "position": "MID",
-          "count": 15,
+          "count": 14,
           "country": "France",
           "positions": [
             "MID"
@@ -177,7 +177,7 @@
       "topPlayers": [
         {
           "name": "Ousmane Dembélé",
-          "count": 15,
+          "count": 14,
           "country": "France",
           "positions": [
             "MID"
@@ -201,7 +201,7 @@
         },
         {
           "name": "Javier Zanetti",
-          "count": 11,
+          "count": 10,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -500,7 +500,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 180
+      "count": 178
     },
     {
       "rank": 2,
@@ -526,7 +526,7 @@
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 17,
+      "count": 16,
       "country": "France",
       "positions": [
         "MID",
@@ -542,19 +542,19 @@
       ]
     },
     {
-      "name": "Javier Zanetti",
-      "count": 12,
-      "country": "Argentina",
-      "positions": [
-        "RB"
-      ]
-    },
-    {
       "name": "Florent Malouda",
       "count": 11,
       "country": "France",
       "positions": [
         "MID"
+      ]
+    },
+    {
+      "name": "Javier Zanetti",
+      "count": 11,
+      "country": "Argentina",
+      "positions": [
+        "RB"
       ]
     },
     {
@@ -602,15 +602,6 @@
       ]
     },
     {
-      "name": "Silvio Marzolini",
-      "count": 8,
-      "country": "Argentina",
-      "positions": [
-        "CB",
-        "LB"
-      ]
-    },
-    {
       "name": "Amer Jamous",
       "count": 7,
       "country": "Jordan",
@@ -618,25 +609,34 @@
         "CM",
         "MID"
       ]
+    },
+    {
+      "name": "Benjamin Pavard",
+      "count": 7,
+      "country": "France",
+      "positions": [
+        "CB",
+        "RB"
+      ]
     }
   ],
   "topWinningTeam": {
-    "country": "France",
-    "count": 13
+    "country": "Brazil",
+    "count": 11
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 53
+    "count": 50
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
       "count": 36,
-      "country": "Portugal"
+      "country": "Brazil"
     },
     {
       "coach": "Michel Hidalgo",
-      "count": 30,
+      "count": 28,
       "country": "France"
     },
     {
@@ -650,9 +650,9 @@
       "country": "Spain"
     },
     {
-      "coach": "César Luis Menotti",
-      "count": 24,
-      "country": "Argentina"
+      "coach": "Bobby Robson",
+      "count": 23,
+      "country": "England"
     }
   ]
 }
