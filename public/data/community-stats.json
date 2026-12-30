@@ -1,78 +1,78 @@
 {
-  "updatedAt": "2026-12-29T14:34:41.870Z",
+  "updatedAt": "2026-12-30T13:41:41.047Z",
   "periodDays": 90,
-  "sinceDate": "2026-09-30T14:34:40.828Z",
-  "totalStarts": 212,
-  "totalWins": 55,
-  "winRate": 25.9,
+  "sinceDate": "2026-10-01T13:41:40.047Z",
+  "totalStarts": 207,
+  "totalWins": 51,
+  "winRate": 24.6,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 21
+      "count": 20
     },
     {
       "rank": 2,
-      "country": "Spain",
-      "count": 17
-    },
-    {
-      "rank": 3,
       "country": "France",
       "count": 17
     },
     {
+      "rank": 3,
+      "country": "Spain",
+      "count": 16
+    },
+    {
       "rank": 4,
       "country": "Argentina",
-      "count": 13
+      "count": 12
     },
     {
       "rank": 5,
-      "country": "England",
+      "country": "Portugal",
       "count": 11
     },
     {
       "rank": 6,
-      "country": "Portugal",
-      "count": 11
+      "country": "England",
+      "count": 10
     }
   ],
   "topNations": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 21
+      "count": 20
     },
     {
       "rank": 2,
-      "country": "Spain",
-      "count": 17
-    },
-    {
-      "rank": 3,
       "country": "France",
       "count": 17
     },
     {
+      "rank": 3,
+      "country": "Spain",
+      "count": 16
+    },
+    {
       "rank": 4,
       "country": "Argentina",
-      "count": 13
+      "count": 12
     },
     {
       "rank": 5,
-      "country": "England",
+      "country": "Portugal",
       "count": 11
     },
     {
       "rank": 6,
-      "country": "Portugal",
-      "count": 11
+      "country": "England",
+      "count": 10
     }
   ],
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 83,
+      "totalVotes": 82,
       "team": [
         {
           "position": "GK",
@@ -86,7 +86,7 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 10,
+          "count": 9,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -103,7 +103,7 @@
         },
         {
           "position": "CB",
-          "name": "Djalma Santos",
+          "name": "Hilderaldo Bellini",
           "count": 5,
           "country": "Brazil",
           "positions": [
@@ -193,7 +193,7 @@
         },
         {
           "name": "Gaizka Mendieta",
-          "count": 11,
+          "count": 10,
           "country": "Spain",
           "positions": [
             "MID"
@@ -201,7 +201,7 @@
         },
         {
           "name": "Javier Zanetti",
-          "count": 10,
+          "count": 9,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -500,7 +500,7 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 178
+      "count": 173
     },
     {
       "rank": 2,
@@ -534,14 +534,6 @@
       ]
     },
     {
-      "name": "Gaizka Mendieta",
-      "count": 12,
-      "country": "Spain",
-      "positions": [
-        "MID"
-      ]
-    },
-    {
       "name": "Florent Malouda",
       "count": 11,
       "country": "France",
@@ -550,11 +542,11 @@
       ]
     },
     {
-      "name": "Javier Zanetti",
+      "name": "Gaizka Mendieta",
       "count": 11,
-      "country": "Argentina",
+      "country": "Spain",
       "positions": [
-        "RB"
+        "MID"
       ]
     },
     {
@@ -566,11 +558,10 @@
       ]
     },
     {
-      "name": "Djalma Santos",
-      "count": 9,
-      "country": "Brazil",
+      "name": "Javier Zanetti",
+      "count": 10,
+      "country": "Argentina",
       "positions": [
-        "CB",
         "RB"
       ]
     },
@@ -584,11 +575,30 @@
       ]
     },
     {
-      "name": "Paco Gento",
+      "name": "Bixente Lizarazu",
       "count": 8,
-      "country": "Spain",
+      "country": "France",
       "positions": [
-        "MID"
+        "LB"
+      ]
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "count": 8,
+      "country": "Portugal",
+      "positions": [
+        "LW",
+        "MID",
+        "ST"
+      ]
+    },
+    {
+      "name": "Djalma Santos",
+      "count": 8,
+      "country": "Brazil",
+      "positions": [
+        "CB",
+        "RB"
       ]
     },
     {
@@ -609,30 +619,21 @@
         "CM",
         "MID"
       ]
-    },
-    {
-      "name": "Benjamin Pavard",
-      "count": 7,
-      "country": "France",
-      "positions": [
-        "CB",
-        "RB"
-      ]
     }
   ],
   "topWinningTeam": {
     "country": "Brazil",
-    "count": 11
+    "count": 10
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 50
+    "count": 46
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
       "count": 36,
-      "country": "Brazil"
+      "country": "Portugal"
     },
     {
       "coach": "Michel Hidalgo",
@@ -641,17 +642,17 @@
     },
     {
       "coach": "Vicente Feola",
-      "count": 27,
+      "count": 25,
       "country": "Brazil"
     },
     {
       "coach": "Luis Aragonés",
-      "count": 26,
+      "count": 24,
       "country": "Spain"
     },
     {
       "coach": "Bobby Robson",
-      "count": 23,
+      "count": 21,
       "country": "England"
     }
   ]
