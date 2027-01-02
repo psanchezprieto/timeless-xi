@@ -1,78 +1,78 @@
 {
-  "updatedAt": "2027-01-01T14:31:23.366Z",
+  "updatedAt": "2027-01-02T13:01:55.178Z",
   "periodDays": 90,
-  "sinceDate": "2026-10-03T14:31:22.499Z",
-  "totalStarts": 207,
-  "totalWins": 51,
-  "winRate": 24.6,
+  "sinceDate": "2026-10-04T13:01:54.007Z",
+  "totalStarts": 194,
+  "totalWins": 49,
+  "winRate": 25.3,
   "topCountriesPlaying": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 20
+      "count": 19
     },
     {
       "rank": 2,
       "country": "France",
-      "count": 17
+      "count": 16
     },
     {
       "rank": 3,
       "country": "Spain",
-      "count": 16
+      "count": 15
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 12
-    },
-    {
-      "rank": 5,
-      "country": "Portugal",
       "count": 11
     },
     {
+      "rank": 5,
+      "country": "Jordan",
+      "count": 9
+    },
+    {
       "rank": 6,
-      "country": "England",
-      "count": 10
+      "country": "Portugal",
+      "count": 9
     }
   ],
   "topNations": [
     {
       "rank": 1,
       "country": "Brazil",
-      "count": 20
+      "count": 19
     },
     {
       "rank": 2,
       "country": "France",
-      "count": 17
+      "count": 16
     },
     {
       "rank": 3,
       "country": "Spain",
-      "count": 16
+      "count": 15
     },
     {
       "rank": 4,
       "country": "Argentina",
-      "count": 12
-    },
-    {
-      "rank": 5,
-      "country": "Portugal",
       "count": 11
     },
     {
+      "rank": 5,
+      "country": "Jordan",
+      "count": 9
+    },
+    {
       "rank": 6,
-      "country": "England",
-      "count": 10
+      "country": "Portugal",
+      "count": 9
     }
   ],
   "topFormations": [
     {
       "formation": "4-4-2",
-      "totalVotes": 82,
+      "totalVotes": 79,
       "team": [
         {
           "position": "GK",
@@ -86,7 +86,7 @@
         {
           "position": "RB",
           "name": "Javier Zanetti",
-          "count": 9,
+          "count": 8,
           "country": "Argentina",
           "positions": [
             "RB"
@@ -113,7 +113,7 @@
         {
           "position": "LB",
           "name": "Roberto Carlos",
-          "count": 8,
+          "count": 7,
           "country": "Brazil",
           "positions": [
             "LB"
@@ -158,7 +158,7 @@
         {
           "name": "Ousmane Dembélé",
           "position": "MID",
-          "count": 14,
+          "count": 13,
           "country": "France",
           "positions": [
             "MID"
@@ -177,7 +177,7 @@
       "topPlayers": [
         {
           "name": "Ousmane Dembélé",
-          "count": 14,
+          "count": 13,
           "country": "France",
           "positions": [
             "MID"
@@ -193,7 +193,7 @@
         },
         {
           "name": "Gaizka Mendieta",
-          "count": 10,
+          "count": 9,
           "country": "Spain",
           "positions": [
             "MID"
@@ -201,18 +201,18 @@
         },
         {
           "name": "Javier Zanetti",
-          "count": 9,
+          "count": 8,
           "country": "Argentina",
           "positions": [
             "RB"
           ]
         },
         {
-          "name": "Roberto Carlos",
-          "count": 8,
-          "country": "Brazil",
+          "name": "Botirali Ergashev",
+          "count": 7,
+          "country": "Uzbekistan",
           "positions": [
-            "LB"
+            "GK"
           ]
         }
       ]
@@ -500,12 +500,12 @@
     {
       "rank": 1,
       "formation": "4-4-2",
-      "count": 173
+      "count": 162
     },
     {
       "rank": 2,
       "formation": "4-3-3",
-      "count": 19
+      "count": 18
     },
     {
       "rank": 3,
@@ -514,19 +514,19 @@
     },
     {
       "rank": 4,
-      "formation": "5-3-2",
-      "count": 4
+      "formation": "4-2-4",
+      "count": 3
     },
     {
       "rank": 5,
-      "formation": "4-2-4",
+      "formation": "5-3-2",
       "count": 3
     }
   ],
   "topPlayersOverall": [
     {
       "name": "Ousmane Dembélé",
-      "count": 16,
+      "count": 15,
       "country": "France",
       "positions": [
         "MID",
@@ -543,7 +543,7 @@
     },
     {
       "name": "Gaizka Mendieta",
-      "count": 11,
+      "count": 10,
       "country": "Spain",
       "positions": [
         "MID"
@@ -551,7 +551,7 @@
     },
     {
       "name": "Roberto Carlos",
-      "count": 11,
+      "count": 10,
       "country": "Brazil",
       "positions": [
         "LB"
@@ -559,19 +559,10 @@
     },
     {
       "name": "Javier Zanetti",
-      "count": 10,
+      "count": 9,
       "country": "Argentina",
       "positions": [
         "RB"
-      ]
-    },
-    {
-      "name": "Bernardo Silva",
-      "count": 8,
-      "country": "Portugal",
-      "positions": [
-        "MID",
-        "RW"
       ]
     },
     {
@@ -580,16 +571,6 @@
       "country": "France",
       "positions": [
         "LB"
-      ]
-    },
-    {
-      "name": "Cristiano Ronaldo",
-      "count": 8,
-      "country": "Portugal",
-      "positions": [
-        "LW",
-        "MID",
-        "ST"
       ]
     },
     {
@@ -602,22 +583,38 @@
       ]
     },
     {
-      "name": "Rivellino",
-      "count": 8,
-      "country": "Brazil",
-      "positions": [
-        "CM",
-        "MID",
-        "ST"
-      ]
-    },
-    {
       "name": "Amer Jamous",
       "count": 7,
       "country": "Jordan",
       "positions": [
         "CM",
         "MID"
+      ]
+    },
+    {
+      "name": "Benjamin Pavard",
+      "count": 7,
+      "country": "France",
+      "positions": [
+        "CB",
+        "RB"
+      ]
+    },
+    {
+      "name": "Bernardo Silva",
+      "count": 7,
+      "country": "Portugal",
+      "positions": [
+        "MID",
+        "RW"
+      ]
+    },
+    {
+      "name": "Botirali Ergashev",
+      "count": 7,
+      "country": "Uzbekistan",
+      "positions": [
+        "GK"
       ]
     }
   ],
@@ -627,27 +624,27 @@
   },
   "topWinningFormation": {
     "formation": "4-4-2",
-    "count": 46
+    "count": 44
   },
   "topCoaches": [
     {
       "coach": "Luiz Felipe Scolari",
-      "count": 36,
+      "count": 34,
       "country": "Brazil"
     },
     {
       "coach": "Michel Hidalgo",
-      "count": 28,
+      "count": 26,
       "country": "France"
     },
     {
       "coach": "Vicente Feola",
-      "count": 25,
+      "count": 23,
       "country": "Brazil"
     },
     {
       "coach": "Luis Aragonés",
-      "count": 24,
+      "count": 22,
       "country": "Spain"
     },
     {
